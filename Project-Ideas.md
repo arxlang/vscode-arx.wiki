@@ -1,5 +1,3 @@
-# Project Ideas
-
 ## Project Idea 1: Rich VS Code Syntax Highlighting for Arx
 
 ### Abstract
